@@ -78,6 +78,9 @@
 #define WPA_PS_DISABLED		1
 #define UNUSED(x)	(void)(x)
 #define CSI_STATUS_REJECTED      -1
+
+struct wpa_driver_nl80211_data *drv;
+struct i802_bss *bss;
 #define CSI_STATUS_SUCCESS        0
 #define ENHANCED_CFR_VER          2
 #define CSI_GROUP_BITMAP          1
